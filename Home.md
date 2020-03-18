@@ -1,4 +1,4 @@
-<img src="./BU_ISCIII_logo.png" alt="logo" width="300" align="right"/>
+<img src="https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/BU_ISCIII_logo.png?raw=true" alt="logo" width="300" align="right"/>
 
 # SARS-Cov2_analysis_pipeline
 ## Introduction
