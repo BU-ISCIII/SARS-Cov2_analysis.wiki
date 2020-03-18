@@ -1,6 +1,7 @@
 <img src="https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/BU_ISCIII_logo.png?raw=true" alt="logo" width="300" align="right"/>
 
-# SARS-Cov2_analysis_pipeline
+
+# SARS-Cov2 repository
 ## Introduction
 This repo will contain all the information we can collect about the bioinformatics analysis of SARS-Cov2. We will try to include:
 1. **General information about the virus:** genomics, epidemiology, molecular mechanisms,etc
