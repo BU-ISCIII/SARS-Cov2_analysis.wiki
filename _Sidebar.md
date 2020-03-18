@@ -2,6 +2,8 @@
 
 2. **[[General information]]**
 
-3. **[[Data resources]]**
+3. **[[Wetlab protocols]]**
 
-4. **[[Analysis pipelines]]**
+4. **[[Data resources]]**
+
+5. **[[Analysis pipelines]]**
