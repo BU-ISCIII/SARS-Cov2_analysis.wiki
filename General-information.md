@@ -8,7 +8,9 @@ Based on phylogeny, taxonomy and established practice, the CSG (Coronaviridae St
 ## 2. Molecular data: structure and replication
 Coronaviruses belong to the subfamily Coronavirinae in the family of Coronaviridae of the order Nidovirales, and this subfamily includes four genera: Alphacoronavirus, Betacoronavirus, Gammacoronavirus, and Deltacoronavirus. 
 The genome of CoVs is a single-stranded positive-sense RNA (+ssRNA) (~30kb) with 5’-cap structure and 3’-poly-A tail.
+
 <img src="https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/images/genes_covid19.PNG?raw=true" align="center" width="500" />
+
 Images obtained from: (Chan et al., 2020)
 
 ### Replication cycle
