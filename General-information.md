@@ -12,7 +12,8 @@ The genome of CoVs is a single-stranded positive-sense RNA (+ssRNA) (~30kb) with
 Images obtained from: (Chan et al., 2020)
 
 ### Replication cycle
-<img src="https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/images/covid_cycle.PNG?raw=true" align="center" width="700" /> (S.Fung & X. Liu, 2020)
+<img src="https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/images/covid_cycle.PNG?raw=true" align="center" width="700" />
+(S.Fung & X. Liu, 2020)
 
 The genomic RNA is used as template to directly translate polyprotein (pp) 1a/1ab, which encodes non-structural proteins (nsps 3,4 and 6) to form the replication-transcription complex (RTC) in a double-membrane vesicles (DMVs). The genome and subgenomes of a typical CoV contain at least 6 open reading frames (ORFs). The first ORFs (ORF1a/b), about two-third of the whole genome length. There is a -1 frameshift between ORF1a (11 proteins) and ORF1b (16 proteins) which allows the use of a ribosomal shifting, leading to production of two polypeptides: pp1a and pp1ab. These polypeptides are processed by virally encoded chymotrypsin-like protease (3CLpro) or main protease (Mpro) and one or two papain-like protease (PLPs). 
 Other ORFs on the one-third of the genome near the 3’-terminus encodes at least four main structural proteins: spike (S), membrane (M), envelope (E), and nucleocapsid (N) proteins. 
