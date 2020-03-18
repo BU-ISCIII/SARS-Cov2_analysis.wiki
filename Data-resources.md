@@ -21,3 +21,7 @@ drive table
 
 ### Completes genomes
 - [GISAID](https://www.gisaid.org/) is de most complete database where the genomes are being shared. You have to login to download the genomes, but it is completely public.
+
+### Primers and probes from RT-PCR schemes collected by [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/laboratory-guidance)
+- [fasta file](https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/data_resources/primers_probes.fasta)
+- [bed file](https://github.com/BU-ISCIII/SARS-Cov2_analysis/blob/master/data_resources/primers_probes.bed) 
