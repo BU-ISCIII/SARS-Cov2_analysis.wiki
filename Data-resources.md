@@ -10,7 +10,7 @@
 - [Virological](http://virological.org/)
 - [Wisconsin high quality data](https://openresearch.labkey.com/wiki/ZEST/Ncov/page.view?name=SARS-CoV-
 2%20Deep%20Sequencing)
-- [iVAR](https://github.com/andersen-lab/ivar) - not for covid19, but for amplicon-based sequencing data, intrahost variability analysis (used in Zika)
+- [iVAR](https://github.com/andersen-lab/ivar) - not for covid19, but for amplicon-based sequencing data, intrahost variability analysis (used in Zika;Grubaugh et al,Genome Biology, 2019)
 
 ## Sharing raw and genome data.
 ### Raw data
