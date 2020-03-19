@@ -3,6 +3,7 @@
 - [Biohackaton 5-11 april](https://github.com/virtual-biohackathons/covid-19-bh20)
 - [China national center bioinformation](https://bigd.big.ac.cn/ncov/?lang=en)
 - [ViralZone](https://viralzone.expasy.org/)
+- [CDC info collection **SUPERCOOL**](https://github.com/CDCgov/SARS-CoV-2_Sequencing)
 
 
 ## Analysis resources
